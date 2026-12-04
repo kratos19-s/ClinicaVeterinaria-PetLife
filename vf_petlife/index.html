@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <title>PetLife</title>
+
+    <!-- Libreria de iconos de Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- Enlazar el HTML con el favicon -->
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <!-- Barra superior -->
+    <header id="top-bar">
+        <div class="container">
+            <div class="top-bar-flex">
+                <div class="top-contacto">
+                    <p>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Complejo Diarco, Colectora Este Ramal Pilar 769
+                    </p>
+                    <a href="tel:+51960252970">
+                        <i class="fa-solid fa-phone"></i>
+                        +51 960 252 970
+                    </a>
+                    <a href="mailto:contacto@petlife.pe">
+                        <i class="fa-solid fa-envelope"></i>
+                        contacto@petlife.pe
+                    </a>
+                </div>
+                <div class="top-rs">
+                    <a target="_blank" href="https://facebook.com/">
+                        <i class="fa-brands fa-facebook fa-xl"></i>
+                    </a>
+                    <a target="_blank" href="https://instagram.com/">
+                        <i class="fa-brands fa-instagram fa-xl"></i>
+                    </a>
+                    <a target="_blank" href="https://api.whatsapp.com/send?phone=51960252970&text=Hola, deseo agendar una cita">
+                        <i class="fa-brands fa-whatsapp fa-xl"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- CABECERA -->
+    <header id="cabecera" class="padding-xs">
+        <div class="container">
+            <div class="nav-bar">
+                <div class="logo-ancho">
+                    <a href="index.html" title="Inicio">
+                        <img class="img-fluid" src="assets/img/logo_petlife.png" alt="Logo de PetLife">
+                    </a>
+                </div>
+
+                <!-- Boton hamburguesa -->
+                <button class="nav-menu-toggle" type="button" aria-expanded="false" aria-label="Abrir menú">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <nav class="nav-menu">
+                    <a href="index.html" aria-current="page">Inicio</a>
+                    <a href="nosotros.html">Nosotros</a>
+                    <a href="servicios.html">Servicios</a>
+                    <a href="equipo.html">Equipo</a>
+                    <a href="contacto.html">Contacto</a>
+                </nav>
+                <div class="nav-agendar">
+                    <a href="#citas">
+                        <i class="fa-regular fa-calendar-days"></i>
+                        Agendar Cita
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. PORTADA -->
+        <section id="portada">
+            <video class="video-fluid" autoplay muted loop>
+                <source src="assets/videos/video-portada.mp4" type="video/mp4">
+            </video>
+
+            <div class="portada-anuncio">
+                <h1>Bienvenidos a PetLife</h1>
+                <p>Cuidamos la salud y el bienestar de tu mascota con atención profesional y mucho cariño.</p>
+                <a href="#nosotros">Conoce más sobre nosotros</a>
+            </div>
+
+        </section>
+
+        <!-- 2. NOSOTROS -->
+        <section id="nosotros">
+            <div class="container">
+                <div class="row">
+                    <div class="nosotros-col1">
+                        <img class="img-fluid" src="assets/img/presentacion.jpg" alt="Veterinaria atendiendo a una mascota">
+                    </div>
+                    <div class="nosotros-col2">
+                        <h3>- Sobre Nosotros</h3>
+                        <h2>PetLife, un lugar seguro para su bienestar</h2>
+                        <p>Somos una clínica veterinaria comprometida con la salud y el bienestar de las mascotas. Contamos con un equipo de profesionales preparados para brindar una atención responsable, cercana y de calidad, ofreciendo diferentes servicios para cuidar a cada mascota en las distintas etapas de su vida.</p>
+                        <a href="equipo.html">
+                            <span class="separar-icono">Conoce nuestro equipo</span> <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="nosotros-col3">
+                        <div class="nosotros-subcol">
+                            <img class="img-fluid rounded-circle" src="assets/img/insignia-huellita.jpg" alt="Huella representativa de experiencia">
+                            <h2>+5 Años<br><span class="resalte-secundario">de experiencia</span></h2>
+                        </div>
+                        <div class="nosotros-subcol">
+                            <img class="img-fluid rounded-circle" src="assets/img/insignia-corazon.jpg" alt="Corazón representativo del cuidado animal">
+                            <h2>Miles de mascotas<br><span class="resalte-secundario">atendidas</span></h2>
+                        </div>
+                        <div class="nosotros-subcol">
+                            <img class="img-fluid rounded-circle" src="assets/img/insignia-escudo.jpg" alt="Escudo representativo de atención profesional">
+                            <h2>Atención con<br><span class="resalte-secundario">calidez y profesionalismo</span></h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. SERVICIOS -->
+        <section id="servicios" class="padding-xl">
+            <div class="container">
+                <h2>Nuestros servicios</h2>
+                <div class="row">
+                    <div class="service-background">
+                        <div class="service-content">
+                            <img class="img-fluid rounded-circle" src="assets/img/servicio1.jpg" alt="Consulta veterinaria">
+                            <h3 class="title">Consulta veterinaria</h3>
+                            <p class="description">Evaluamos el estado de salud de tu mascota y brindamos recomendaciones para su cuidado.</p>
+                        </div>
+                    </div>
+
+                    <div class="service-background">
+                        <div class="service-content">
+                            <img class="img-fluid rounded-circle" src="assets/img/servicio2.jpg" alt="Baño y grooming">
+                            <h3 class="title">Baño y grooming</h3>
+                            <p class="description">Cuidamos la higiene y apariencia de tu mascota mediante servicios de baño y grooming.</p>
+                        </div>
+                    </div>
+
+                    <div class="service-background">
+                        <div class="service-content">
+                            <img class="img-fluid rounded-circle" src="assets/img/servicio3.jpg" alt="Vacunación de mascotas">
+                            <h3 class="title">Vacunación</h3>
+                            <p class="description">Protegemos a tu mascota mediante la aplicación responsable de sus vacunas.</p>
+                        </div>
+                    </div>
+
+                    <div class="service-background">
+                        <div class="service-content">
+                            <img class="img-fluid rounded-circle" src="assets/img/servicio4.jpg" alt="Limpieza dental para mascotas">
+                            <h3 class="title">Limpieza dental</h3>
+                            <p class="description">Ayudamos a mantener una adecuada higiene bucal para cuidar los dientes de tu mascota.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. TARIFAS -->
+        <section id="tarifas" class="padding-xl">
+            <div class="container">
+                <h2>Tarifas referenciales</h2>
+
+                <table class="tbl-tarifas">
+                    <thead>
+                        <tr>
+                            <th>Servicio</th>
+                            <th>Duración</th>
+                            <th>Precio</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Consulta veterinaria</td>
+                            <td>30 minutos</td>
+                            <td>S/ 50.00</td>
+                        </tr>
+
+                        <tr>
+                            <td>Vacunación</td>
+                            <td>20 minutos</td>
+                            <td>S/ 60.00</td>
+                        </tr>
+
+                        <tr>
+                            <td>Baño y grooming</td>
+                            <td>60 minutos</td>
+                            <td>S/ 70.00</td>
+                        </tr>
+
+                        <tr>
+                            <td>Limpieza dental</td>
+                            <td>45 minutos</td>
+                            <td>S/ 90.00</td>
+                        </tr>
+
+                        <tr>
+                            <td>Desparasitación</td>
+                            <td>20 minutos</td>
+                            <td>S/ 45.00</td>
+                        </tr>
+                    </tbody>
+
+                    <tfoot>
+                        <tr>
+                            <td colspan="3">(*) Precios referenciales sujetos a evaluación veterinaria.</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <!-- 5. AGENDAR CITA -->
+        <section id="citas" class="padding-xl">
+            <div class="container">
+                <h2>Agenda una cita</h2>
+                <p class="descripcion-seccion">Completa tus datos y selecciona el servicio que necesitas para tu mascota.</p>
+
+                <form>
+                    <div class="form-flex">
+                        <div class="form-item">
+                            <label for="nombre">Nombre completo</label>
+                            <input type="text" id="nombre" placeholder="Ingresa tu nombre" required>
+                        </div>
+
+                        <div class="form-item">
+                            <label for="correo">Correo electrónico</label>
+                            <input type="email" id="correo" placeholder="Ingresa tu correo" required>
+                        </div>
+
+                        <div class="form-item">
+                            <label for="telefono">Teléfono</label>
+                            <input type="tel" id="telefono" placeholder="Ingresa tu teléfono" required>
+                        </div>
+
+                        <div class="form-item">
+                            <label for="servicio">Servicio</label>
+                            <select id="servicio" required>
+                                <option value="">Selecciona un servicio</option>
+                                <option value="consulta">Consulta veterinaria</option>
+                                <option value="vacunacion">Vacunación</option>
+                                <option value="grooming">Baño y grooming</option>
+                                <option value="dental">Limpieza dental</option>
+                            </select>
+                        </div>
+
+                        <div class="form-item-full">
+                            <label for="mensaje">Mensaje</label>
+                            <textarea id="mensaje" rows="5" placeholder="Cuéntanos brevemente qué necesita tu mascota" required></textarea>
+                        </div>
+                    </div>
+
+                    <button class="form-submit" type="submit">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        Enviar solicitud
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- 6. CONSEJOS -->
+        <section id="consejos" class="padding-xl">
+            <div class="container">
+                <h2>Consejos para el cuidado de tu mascota</h2>
+
+                <div class="row">
+                    <div class="consejos-texto">
+                        <h3>El bienestar de tu mascota es importante</h3>
+                        <p>Una buena alimentación, las vacunas, los controles veterinarios y una correcta higiene ayudan a mantener una vida saludable para perros y gatos.</p>
+                        <p>En esta sección compartimos información útil para promover el cuidado responsable de las mascotas.</p>
+                    </div>
+
+                    <div class="consejos-video">
+                        <iframe class="video-fluid"
+                            src="https://www.youtube.com/embed/TbgB5zH8_3E"
+                            title="Video sobre el cuidado de mascotas"
+                            frameborder="0"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. GALERÍA -->
+        <section id="galeria">
+            <div class="container">
+                <h2>Nuestra galería</h2>
+                <p class="descripcion-seccion">Conoce algunos momentos de nuestro trabajo y del cuidado que brindamos a las mascotas.</p>
+                <div class="grid-galeria">
+                    <div class="grid-item">
+                        <img class="img-fluid galeria-img" src="assets/img/galeria1.jpg" alt="Gato durante atención veterinaria">
+                    </div>
+
+                    <div class="grid-item">
+                        <img class="img-fluid galeria-img" src="assets/img/galeria2.jpg" alt="Perro durante revisión veterinaria">
+                    </div>
+
+                    <div class="grid-item">
+                        <img class="img-fluid galeria-img" src="assets/img/galeria3.jpg" alt="Veterinario cuidando a un perro">
+                    </div>
+
+                    <div class="grid-item">
+                        <img class="img-fluid galeria-img" src="assets/img/galeria4.jpg" alt="Perro durante servicio de grooming">
+                    </div>
+
+                    <div class="grid-item">
+                        <img class="img-fluid galeria-img" src="assets/img/galeria5.jpg" alt="Veterinario atendiendo a un perro">
+                    </div>
+
+                    <div class="grid-item">
+                        <img class="img-fluid galeria-img" src="assets/img/galeria6.jpg" alt="Veterinario junto a un perro">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. CONTACTO -->
+        <section id="contacto">
+            <div class="container">
+                <h2>Contáctanos</h2>
+                <p class="descripcion-contacto">Estamos disponibles para ayudarte con el cuidado y bienestar de tu mascota.</p>
+
+                <div class="row">
+                    <div class="contacto-item">
+                        <h3>Datos de contacto</h3>
+                        <p>Teléfono: +51 960 252 970</p>
+                        <p>Correo: contacto@petlife.pe</p>
+                    </div>
+
+                    <div class="contacto-item">
+                        <h3>Ubicación</h3>
+                        <p>Buenos aires, Argentina</p>
+                        <p>Complejo Diarco, Colectora Este Ramal Pilar 769</p>
+                    </div>
+
+                    <div class="contacto-item">
+                        <h3>Horario de atención</h3>
+                        <p>Lunes a viernes: 9:00 a.m. - 7:00 p.m.</p>
+                        <p>Sábado y domingo: 9:00 a.m. - 2:00 p.m.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+ 
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer-padding-xs">
+        <div class="container">
+            <div class="footer-row">
+                <div>
+                    <img class="img-fluid footer-logo" src="assets/img/logo_petlife.png" alt="Logo de PetLife">
+                    <!-- Redes Sociales -->
+                    <div class="footer-rs">
+                        <a target="_blank" href="https://facebook.com/">
+                            <i class="fa-brands fa-facebook"></i>
+                        </a>
+
+                        <a target="_blank" href="https://instagram.com/">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a target="_blank" href="https://api.whatsapp.com/send?phone=51960252970">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                    <p>Cuidamos a quienes te hacen feliz.</p>
+                </div>
+                
+                <div class="footer-columna">
+                    <h3>Contacto</h3>
+                    <a href="tel:+51960252970">
+                        <i class="fa-solid fa-phone"></i>
+                        +51 960 252 970
+                    </a>
+                    <a href="mailto:contacto@petlife.pe">
+                        <i class="fa-solid fa-envelope"></i>
+                        contacto@petlife.pe
+                    </a>
+                    <p>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Complejo Diarco, Colectora Este Ramal Pilar 769
+                    </p>
+                </div>
+
+                <div class="footer-columna">
+                    <h3>Enlaces</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="nosotros.html">Nosotros</a></li>
+                        <li><a href="servicios.html">Servicios</a></li>
+                        <li><a href="equipo.html">Equipo</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="site-copyright">
+                &copy; 2026 PetLife. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-up" type="button" title="Volver arriba" aria-label="Volver arriba" hidden>
+        <i class="fa-solid fa-angle-up"></i>
+    </button>
+
+    <!-- Enlaza el HTML con la libreria principal de javascript -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
